@@ -1,0 +1,115 @@
+{
+  "title": "轻食酸奶「轻醒」，早餐新选择，轻松开启活力一天",
+  "script_segments": [
+    {
+      "segment_id": 1,
+      "time_range": "0-6秒",
+      "voiceover": "姐妹们，有没有和我一样，早上起来饿得慌，但又不想吃太多油腻的东西？",
+      "scene_note": "镜头对准博主，背景为温馨的厨房环境"
+    },
+    {
+      "segment_id": 2,
+      "time_range": "6-12秒",
+      "voiceover": "今天给大家分享一款超赞的早餐——轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶。",
+      "scene_note": "镜头切换至产品，展示轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶的包装和产品特点"
+    },
+    {
+      "segment_id": 3,
+      "time_range": "12-18秒",
+      "voiceover": "高蛋白，饱腹感强，低负担，简直是早餐的最佳选择。",
+      "scene_note": "镜头展示酸奶的配料和营养成分表"
+    },
+    {
+      "segment_id": 4,
+      "time_range": "18-24秒",
+      "voiceover": "食材准备超简单，只需要把酸奶倒入碗中，撒上喜欢的果干和坚果。",
+      "scene_note": "镜头展示食材准备过程，包括酸奶、果干和坚果"
+    },
+    {
+      "segment_id": 5,
+      "time_range": "24-30秒",
+      "voiceover": "真的太好吃了，一起好好吃饭，从选择健康开始。",
+      "scene_note": "镜头对准博主，展示满意的表情"
+    },
+    {
+      "segment_id": 6,
+      "time_range": "30-36秒",
+      "voiceover": "无论是早餐、运动后还是下午茶，都是不错的选择。",
+      "scene_note": "镜头展示酸奶在不同场景下的使用"
+    },
+    {
+      "segment_id": 7,
+      "time_range": "36-42秒",
+      "voiceover": "轻食酸奶「轻醒」，让你轻松开启活力一天。",
+      "scene_note": "镜头对准博主，展示自信的笑容"
+    },
+    {
+      "segment_id": 8,
+      "time_range": "42-48秒",
+      "voiceover": "好了，今天就分享到这里。",
+      "scene_note": "镜头对准博主，展示结束语"
+    }
+  ],
+  "product_placement_note": "在食材准备、制作步骤和总结分享环节中展示轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶",
+  "cta": "快来试试轻食酸奶「轻醒」，开启你的健康生活吧！",
+  "total_duration_estimate": 75,
+  "word_count": 185,
+  "storyboard": [
+    {
+      "shot_id": 1,
+      "visual": "博主在温馨的厨房环境中，展示饥饿的表情。",
+      "voiceover": "姐妹们，有没有和我一样，早上起来饿得慌，但又不想吃太多油腻的东西？",
+      "props": "厨房环境、食材",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 2,
+      "visual": "镜头切换至轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶的包装和产品特点。",
+      "voiceover": "今天给大家分享一款超赞的早餐——轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶。",
+      "props": "轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 3,
+      "visual": "展示酸奶的配料和营养成分表。",
+      "voiceover": "高蛋白，饱腹感强，低负担，简直是早餐的最佳选择。",
+      "props": "酸奶配料、营养成分表",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 4,
+      "visual": "展示食材准备过程，包括酸奶、果干和坚果。",
+      "voiceover": "食材准备超简单，只需要把酸奶倒入碗中，撒上喜欢的果干和坚果。",
+      "props": "酸奶、果干、坚果",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 5,
+      "visual": "博主展示满意的表情。",
+      "voiceover": "真的太好吃了，一起好好吃饭，从选择健康开始。",
+      "props": "博主表情",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 6,
+      "visual": "展示酸奶在不同场景下的使用。",
+      "voiceover": "无论是早餐、运动后还是下午茶，都是不错的选择。",
+      "props": "酸奶在不同场景下的使用",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 7,
+      "visual": "博主展示自信的笑容。",
+      "voiceover": "轻食酸奶「轻醒」，让你轻松开启活力一天。",
+      "props": "博主表情",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 8,
+      "visual": "博主展示结束语。",
+      "voiceover": "好了，今天就分享到这里。",
+      "props": "博主表情",
+      "duration_seconds": 6
+    }
+  ]
+}

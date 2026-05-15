@@ -1,0 +1,101 @@
+{
+  "influencer_name": "凌二七",
+  "hook_types": [
+    "美食推荐",
+    "生活小技巧"
+  ],
+  "content_structure": [
+    "介绍美食",
+    "制作步骤",
+    "健康小贴士",
+    "总结分享"
+  ],
+  "language_style": {
+    "sentence_length": "短句/长句/混合",
+    "tone": "口语化",
+    "signature_phrases": [
+      "配什么都好吃！",
+      "好了，今天就分享到这里。",
+      "我们一起好好吃饭。"
+    ],
+    "ending_formula": "总结分享"
+  },
+  "shot_preferences": {
+    "camera_style": "手持",
+    "scene": "厨房",
+    "product_placement": "食材展示，制作过程"
+  },
+  "evidence_summary": {
+    "opening_patterns": [
+      "直接介绍美食名称和特点",
+      "提出问题或需求"
+    ],
+    "ending_patterns": [
+      "总结分享，表达个人感受"
+    ],
+    "recurring_phrases": [
+      "低卡",
+      "好吃",
+      "简单"
+    ],
+    "visual_cues": [
+      "食材特写",
+      "制作过程"
+    ]
+  },
+  "style_rules": {
+    "must_have": [
+      "食材介绍",
+      "制作步骤",
+      "健康小贴士",
+      "个人感受分享"
+    ],
+    "preferred": [
+      "美食图片展示",
+      "生活场景融入"
+    ],
+    "must_avoid": [
+      "复杂烹饪步骤",
+      "专业术语"
+    ]
+  },
+  "source_evidence": [
+    {
+      "evidence": "配什么都好吃！最近超爱的3种万能酸奶酱",
+      "supports": [
+        "hook_types",
+        "evidence_summary.opening_patterns"
+      ],
+      "reason": "直接介绍美食名称和特点，吸引读者兴趣"
+    },
+    {
+      "evidence": "先把黄瓜切成很细的丝，再加一点黑胡椒。",
+      "supports": [
+        "content_structure",
+        "evidence_summary.recurring_phrases"
+      ],
+      "reason": "展示制作步骤，强调简单易行"
+    },
+    {
+      "evidence": "热量不高，完全不会有负担。",
+      "supports": [
+        "language_style",
+        "evidence_summary.recurring_phrases"
+      ],
+      "reason": "使用口语化的表达，强调健康小贴士"
+    },
+    {
+      "evidence": "好了，今天就分享到这里。我是027，我们一起好好吃饭。",
+      "supports": [
+        "language_style",
+        "evidence_summary.ending_patterns"
+      ],
+      "reason": "总结分享，表达个人感受，形成固定结尾格式"
+    }
+  ],
+  "confidence_notes": "样本支撑充分",
+  "avoid": [
+    "复杂烹饪步骤",
+    "专业术语"
+  ]
+}

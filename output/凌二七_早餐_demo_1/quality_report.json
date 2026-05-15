@@ -1,0 +1,43 @@
+{
+  "overall_risk_level": "中",
+  "pass": true,
+  "risk_items": [
+    {
+      "risk_id": 1,
+      "original_text": "，饱腹感强，低负担，简直是早餐的最佳选择。\n食材准备超简单，只需要把",
+      "risk_type": "绝对化",
+      "risk_level": "中",
+      "reason": "出现绝对化用语“最佳”，可能触发广告法风险。",
+      "suggestion": "改为更克制的主观表达，避免绝对结论。",
+      "source": "规则"
+    },
+    {
+      "risk_id": 2,
+      "original_text": "高蛋白，饱腹感强，低负担，简直是早餐的最佳选择。",
+      "risk_type": "功效词",
+      "risk_level": "低",
+      "reason": "虽然提到了饱腹感强，但并未直接涉及禁用词，且未使用绝对化用语。",
+      "suggestion": "无",
+      "source": "模型"
+    },
+    {
+      "risk_id": 3,
+      "original_text": "无论是早餐、运动后还是下午茶，都是不错的选择。",
+      "risk_type": "隐性暗示",
+      "risk_level": "低",
+      "reason": "虽然提到了运动后，但并未直接涉及禁用词，且未使用绝对化用语。",
+      "suggestion": "无",
+      "source": "模型"
+    },
+    {
+      "risk_id": 4,
+      "original_text": "轻食酸奶「轻醒」，让你轻松开启活力一天。",
+      "risk_type": "隐性暗示",
+      "risk_level": "低",
+      "reason": "虽然提到了开启活力一天，但并未直接涉及禁用词，且未使用绝对化用语。",
+      "suggestion": "无",
+      "source": "模型"
+    }
+  ],
+  "summary": "综合规则与模型审查，共识别 4 项风险：高风险 0 项，中风险 1 项，低风险 3 项。"
+}

@@ -1,0 +1,32 @@
+{
+  "overall_risk_level": "中",
+  "pass": true,
+  "risk_items": [
+    {
+      "risk_id": 1,
+      "original_text": "轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶。",
+      "risk_type": "功效词",
+      "risk_level": "中",
+      "reason": "高蛋白可能涉及功效词风险，需谨慎使用。",
+      "suggestion": "建议删除或替换为中性描述，如「这款酸奶蛋白质含量较高」"
+    },
+    {
+      "risk_id": 2,
+      "original_text": "简单几口，就能感觉到满满的能量，完全不会有负担。",
+      "risk_type": "虚假宣传",
+      "risk_level": "中",
+      "reason": "能量和负担感属于主观感受，无法证实。",
+      "suggestion": "建议修改为「口感轻盈，食用后感觉舒适」"
+    },
+    {
+      "risk_id": 3,
+      "original_text": "无论是早餐、运动后，还是下午茶，都是不错的选择。",
+      "risk_type": "隐性暗示",
+      "risk_level": "中",
+      "reason": "未直接使用禁用词，但暗示了产品适合多种场景使用，可能涉及功效暗示。",
+      "suggestion": "建议修改为「适合多种食用场景，如早餐、运动后或下午茶」"
+    }
+  ],
+  "summary": "脚本存在中风险项，建议修改相关描述以符合平台规范。",
+  "source": "模型"
+}

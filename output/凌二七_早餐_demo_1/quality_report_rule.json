@@ -1,0 +1,16 @@
+{
+  "overall_risk_level": "中",
+  "pass": true,
+  "risk_items": [
+    {
+      "risk_id": 1,
+      "original_text": "，饱腹感强，低负担，简直是早餐的最佳选择。\n食材准备超简单，只需要把",
+      "risk_type": "绝对化",
+      "risk_level": "中",
+      "reason": "出现绝对化用语“最佳”，可能触发广告法风险。",
+      "suggestion": "改为更克制的主观表达，避免绝对结论。",
+      "source": "规则"
+    }
+  ],
+  "summary": "规则检查发现若干中风险表达，建议人工复核并优化措辞。"
+}

@@ -1,0 +1,80 @@
+{
+  "title": "猜猜我今天练什么？",
+  "script_segments": [
+    {
+      "segment_id": 1,
+      "time_range": "0-6秒",
+      "voiceover": "猜猜我今天练什么？",
+      "scene_note": "镜头对准博主，博主站在健身房内，表情轻松愉快"
+    },
+    {
+      "segment_id": 2,
+      "time_range": "6-18秒",
+      "voiceover": "今天可是挑战了我的极限，感觉全身的肌肉都在喊话。",
+      "scene_note": "镜头跟随博主运动，展示博主在健身房内的动态"
+    },
+    {
+      "segment_id": 3,
+      "time_range": "18-30秒",
+      "voiceover": "运动完，来点什么补补能量呢？",
+      "scene_note": "镜头切换至博主手持轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶"
+    },
+    {
+      "segment_id": 4,
+      "time_range": "30-45秒",
+      "voiceover": "这款酸奶口感细腻，高蛋白，饱腹感十足，低负担，真的是健身人士的福音。",
+      "scene_note": "镜头展示博主边走边吃酸奶的画面"
+    },
+    {
+      "segment_id": 5,
+      "time_range": "45-60秒",
+      "voiceover": "你相信我吧，吃得对，心情都会更稳一点。",
+      "scene_note": "镜头对准博主，博主微笑着"
+    }
+  ],
+  "product_placement_note": "在运动后，博主手持轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶，边走边吃，展示产品作为运动后补充能量的选择。",
+  "cta": "喜欢健身的你，试试这款酸奶吧，保证让你爱上它！",
+  "style_match_notes": [
+    "脚本通过直接分享型开场，结合身份认同型元素，符合style_rules.must_have的要求。",
+    "脚本避免了style_card.avoid中列出的所有表达方式，如减肥、治疗等，符合必须避免的要求。"
+  ],
+  "total_duration_estimate": 75,
+  "word_count": 185,
+  "storyboard": [
+    {
+      "shot_id": 1,
+      "visual": "博主站在健身房内，表情轻松愉快",
+      "voiceover": "猜猜我今天练什么？",
+      "props": "运动装备",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 2,
+      "visual": "镜头跟随博主运动，展示博主在健身房内的动态",
+      "voiceover": "今天可是挑战了我的极限，感觉全身的肌肉都在喊话。",
+      "props": "运动器材",
+      "duration_seconds": 12
+    },
+    {
+      "shot_id": 3,
+      "visual": "镜头切换至博主手持轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶",
+      "voiceover": "运动完，来点什么补补能量呢？",
+      "props": "轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶",
+      "duration_seconds": 12
+    },
+    {
+      "shot_id": 4,
+      "visual": "镜头展示博主边走边吃酸奶的画面",
+      "voiceover": "这款酸奶口感细腻，高蛋白，饱腹感十足，低负担，真的是健身人士的福音。",
+      "props": "轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶",
+      "duration_seconds": 15
+    },
+    {
+      "shot_id": 5,
+      "visual": "镜头对准博主，博主微笑着",
+      "voiceover": "你相信我吧，吃得对，心情都会更稳一点。",
+      "props": "",
+      "duration_seconds": 15
+    }
+  ]
+}

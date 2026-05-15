@@ -1,0 +1,51 @@
+{
+  "brand_name": "轻食酸奶「轻醒」",
+  "jobs": [
+    {
+      "job_id": "凌二七_早餐_style_v2",
+      "scene": "早餐场景",
+      "influencer_name": "凌二七",
+      "risk_level": "低",
+      "output_dir": "F:\\就业\\项目\\解决方案\\mcn-script-assistant\\output\\凌二七_早餐_style_v2"
+    },
+    {
+      "job_id": "凌二七_早餐_style_v3",
+      "scene": "早餐场景",
+      "influencer_name": "凌二七",
+      "risk_level": "低",
+      "output_dir": "F:\\就业\\项目\\解决方案\\mcn-script-assistant\\output\\凌二七_早餐_style_v3"
+    },
+    {
+      "job_id": "小九妹妹_练后_正式版",
+      "scene": "运动后场景",
+      "influencer_name": "小九妹妹",
+      "risk_level": "中",
+      "output_dir": "F:\\就业\\项目\\解决方案\\mcn-script-assistant\\output\\小九妹妹_练后_正式版"
+    }
+  ],
+  "product_name": "0蔗糖高蛋白希腊酸奶",
+  "product_features": [
+    "高蛋白",
+    "饱腹感",
+    "低负担"
+  ],
+  "target_audience": {
+    "age_range": "22-35岁",
+    "gender": "女性",
+    "location": "城市",
+    "interests": [
+      "健身",
+      "控糖",
+      "轻食",
+      "上班族效率生活"
+    ]
+  },
+  "use_scenarios": [
+    "早餐",
+    "运动后",
+    "下午茶"
+  ],
+  "content_style": "自然种草",
+  "last_updated_at": "2026-05-15T13:25:22",
+  "latest_job_id": "小九妹妹_练后_正式版"
+}

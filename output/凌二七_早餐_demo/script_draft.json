@@ -1,0 +1,89 @@
+{
+  "title": "办公室早餐新宠，轻食酸奶「轻醒」让我轻松开启一天！",
+  "script_segments": [
+    {
+      "segment_id": 1,
+      "time_range": "0-6秒",
+      "voiceover": "早上好，是不是又到了一天中最饿的时候？",
+      "scene_note": "镜头对准博主，微笑着站在厨房里"
+    },
+    {
+      "segment_id": 2,
+      "time_range": "6-12秒",
+      "voiceover": "今天我要给大家分享一款早餐新宠——轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶。",
+      "scene_note": "镜头切换至轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶的包装和产品展示"
+    },
+    {
+      "segment_id": 3,
+      "time_range": "12-18秒",
+      "voiceover": "高蛋白，饱腹感强，而且低负担，真的是太好吃了。",
+      "scene_note": "镜头对准博主，博主拿起酸奶品尝，表情享受"
+    },
+    {
+      "segment_id": 4,
+      "time_range": "18-24秒",
+      "voiceover": "简单几口，就能感觉到满满的能量，完全不会有负担。",
+      "scene_note": "镜头对准博主，博主微笑着展示酸奶杯"
+    },
+    {
+      "segment_id": 5,
+      "time_range": "24-30秒",
+      "voiceover": "无论是早餐、运动后，还是下午茶，都是不错的选择。",
+      "scene_note": "镜头切换至不同的使用场景，如办公室、健身房、咖啡馆"
+    },
+    {
+      "segment_id": 6,
+      "time_range": "30-36秒",
+      "voiceover": "轻食酸奶「轻醒」，让你轻松开启一天。",
+      "scene_note": "镜头对准博主，博主自信地展示酸奶杯"
+    }
+  ],
+  "product_placement_note": "在展示酸奶杯和品尝酸奶的过程中，自然地展示轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶的产品特点。",
+  "cta": "赶快试试看这款轻食酸奶「轻醒」，让我们的早餐更加健康美味吧！",
+  "total_duration_estimate": 75,
+  "word_count": 185,
+  "storyboard": [
+    {
+      "shot_id": 1,
+      "visual": "博主微笑着站在厨房里",
+      "voiceover": "早上好，是不是又到了一天中最饿的时候？",
+      "props": "厨房",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 2,
+      "visual": "轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶的包装和产品展示",
+      "voiceover": "今天我要给大家分享一款早餐新宠——轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶。",
+      "props": "轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 3,
+      "visual": "博主拿起酸奶品尝，表情享受",
+      "voiceover": "高蛋白，饱腹感强，而且低负担，真的是太好吃了。",
+      "props": "轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 4,
+      "visual": "博主微笑着展示酸奶杯",
+      "voiceover": "简单几口，就能感觉到满满的能量，完全不会有负担。",
+      "props": "轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 5,
+      "visual": "镜头切换至不同的使用场景，如办公室、健身房、咖啡馆",
+      "voiceover": "无论是早餐、运动后，还是下午茶，都是不错的选择。",
+      "props": "办公室、健身房、咖啡馆",
+      "duration_seconds": 6
+    },
+    {
+      "shot_id": 6,
+      "visual": "博主自信地展示酸奶杯",
+      "voiceover": "轻食酸奶「轻醒」，让你轻松开启一天。",
+      "props": "轻食酸奶「轻醒」0蔗糖高蛋白希腊酸奶",
+      "duration_seconds": 6
+    }
+  ]
+}

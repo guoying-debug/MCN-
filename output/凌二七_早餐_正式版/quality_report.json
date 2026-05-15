@@ -1,0 +1,25 @@
+{
+  "overall_risk_level": "低",
+  "pass": true,
+  "risk_items": [
+    {
+      "risk_id": 1,
+      "original_text": "真的太适合我这种健身达人了。",
+      "risk_type": "隐性暗示",
+      "risk_level": "低",
+      "reason": "虽然未直接使用禁用词，但‘健身达人’可能暗示产品对健身有特定功效。",
+      "suggestion": "建议删除或替换为更中性的描述，如‘适合注重健康饮食的人群’。",
+      "source": "模型"
+    },
+    {
+      "risk_id": 2,
+      "original_text": "这样搭配的早餐，低卡又健康，完全不会有负担，而且饱腹感十足。",
+      "risk_type": "绝对化",
+      "risk_level": "低",
+      "reason": "‘完全不会有负担’属于绝对化用语。",
+      "suggestion": "建议修改为‘相对轻松’或‘较为舒适’等更中性的表达。",
+      "source": "模型"
+    }
+  ],
+  "summary": "综合规则与模型审查，共识别 2 项风险：高风险 0 项，中风险 0 项，低风险 2 项。"
+}

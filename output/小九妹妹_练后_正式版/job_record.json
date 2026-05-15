@@ -1,0 +1,16 @@
+{
+  "job_id": "小九妹妹_练后_正式版",
+  "created_at": "2026-05-15T13:25:22",
+  "model": "glm-4-flash",
+  "brand_name": "轻食酸奶「轻醒」",
+  "influencer_name": "小九妹妹",
+  "scene": "运动后场景",
+  "sample_files": [
+    "f:\\就业\\项目\\解决方案\\mcn-script-assistant\\examples\\小九妹妹_samples.txt"
+  ],
+  "quality_pass": true,
+  "risk_level": "中",
+  "output_dir": "F:\\就业\\项目\\解决方案\\mcn-script-assistant\\output\\小九妹妹_练后_正式版",
+  "final_script_path": "F:\\就业\\项目\\解决方案\\mcn-script-assistant\\output\\小九妹妹_练后_正式版\\final_script.md",
+  "quality_report_path": "F:\\就业\\项目\\解决方案\\mcn-script-assistant\\output\\小九妹妹_练后_正式版\\quality_report.json"
+}

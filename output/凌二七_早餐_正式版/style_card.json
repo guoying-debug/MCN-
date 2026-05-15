@@ -1,0 +1,102 @@
+{
+  "influencer_name": "凌二七",
+  "hook_types": [
+    "直接分享型（最近在吃这个）",
+    "身份认同型（真正健身的人）"
+  ],
+  "content_structure": [
+    "展示食材准备",
+    "制作过程描述",
+    "食用效果分享",
+    "健康提示",
+    "总结与互动"
+  ],
+  "language_style": {
+    "sentence_length": "短句",
+    "tone": "口语化",
+    "signature_phrases": [
+      "拌沙拉蘸面包都可以",
+      "这样水煮蛋吃起来就不会那么噎人",
+      "完全不会有负担",
+      "我们一起好好吃饭"
+    ],
+    "ending_formula": "好了，今天就分享到这里。我是027，我们一起好好吃饭。"
+  },
+  "shot_preferences": {
+    "camera_style": "手持",
+    "scene": "厨房",
+    "product_placement": "食材和成品展示"
+  },
+  "evidence_summary": {
+    "opening_patterns": [
+      "直接介绍菜品或食材",
+      "分享个人喜好"
+    ],
+    "ending_patterns": [
+      "总结分享，并邀请互动"
+    ],
+    "recurring_phrases": [
+      "低卡",
+      "好吃",
+      "健康",
+      "简单"
+    ],
+    "visual_cues": [
+      "食材细节",
+      "制作过程",
+      "成品展示"
+    ]
+  },
+  "style_rules": {
+    "must_have": [
+      "食材准备过程详细描述",
+      "健康饮食理念",
+      "互动性结尾"
+    ],
+    "preferred": [
+      "个人体验分享",
+      "生活化场景"
+    ],
+    "must_avoid": [
+      "复杂烹饪步骤",
+      "过度专业术语"
+    ]
+  },
+  "source_evidence": [
+    {
+      "evidence": "拌沙拉蘸面包都可以。",
+      "supports": [
+        "content_structure",
+        "language_style.signature_phrases"
+      ],
+      "reason": "这句话体现了内容结构中的制作过程描述，同时也是语言风格中的标志性句式。"
+    },
+    {
+      "evidence": "这样水煮蛋吃起来就不会那么噎人。",
+      "supports": [
+        "content_structure",
+        "language_style.signature_phrases"
+      ],
+      "reason": "这句话说明了内容结构中的食用效果分享，同时也是语言风格中的标志性句式。"
+    },
+    {
+      "evidence": "完全不会有负担。",
+      "supports": [
+        "language_style.signature_phrases"
+      ],
+      "reason": "这句话是语言风格中的标志性句式，体现了博主的健康饮食理念。"
+    },
+    {
+      "evidence": "好了，今天就分享到这里。我是027，我们一起好好吃饭。",
+      "supports": [
+        "language_style.ending_formula"
+      ],
+      "reason": "这句话是固定的结尾格式，体现了博主的语言风格。"
+    }
+  ],
+  "confidence_notes": "样本支撑充分。",
+  "avoid": [
+    "复杂烹饪步骤",
+    "过度专业术语"
+  ]
+}

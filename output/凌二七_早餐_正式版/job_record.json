@@ -1,0 +1,16 @@
+{
+  "job_id": "凌二七_早餐_style_v3",
+  "created_at": "2026-05-15T11:33:11",
+  "model": "glm-4-flash",
+  "brand_name": "轻食酸奶「轻醒」",
+  "influencer_name": "凌二七",
+  "scene": "早餐场景",
+  "sample_files": [
+    "f:\\就业\\项目\\解决方案\\mcn-script-assistant\\examples\\凌二七_samples.txt"
+  ],
+  "quality_pass": true,
+  "risk_level": "低",
+  "output_dir": "F:\\就业\\项目\\解决方案\\mcn-script-assistant\\output\\凌二七_早餐_style_v3",
+  "final_script_path": "F:\\就业\\项目\\解决方案\\mcn-script-assistant\\output\\凌二七_早餐_style_v3\\final_script.md",
+  "quality_report_path": "F:\\就业\\项目\\解决方案\\mcn-script-assistant\\output\\凌二七_早餐_style_v3\\quality_report.json"
+}

@@ -1,0 +1,27 @@
+{
+  "sample_file_count": 1,
+  "sample_line_count": 11,
+  "average_line_length": 18.9,
+  "short_line_ratio": 0.09,
+  "question_line_count": 0,
+  "exclamation_line_count": 2,
+  "opening_samples": [
+    "配什么都好吃！最近超爱的3种万能酸奶酱",
+    "低卡酸奶酱真的太好吃了，拌沙拉蘸面包都可以。",
+    "先把黄瓜切成很细的丝，再加一点黑胡椒。",
+    "这样水煮蛋吃起来就不会那么噎人。"
+  ],
+  "ending_samples": [
+    "最近早餐一直这样吃，准备起来很快。",
+    "能提前备好的我都会前一天晚上先准备好。",
+    "早上只要拿出来配一下，就可以直接吃。",
+    "我不太喜欢很复杂的早餐，这样最省事。"
+  ],
+  "first_person_examples": [
+    "好了，今天就分享到这里。我是027，我们一起好好吃饭。",
+    "能提前备好的我都会前一天晚上先准备好。",
+    "我不太喜欢很复杂的早餐，这样最省事。"
+  ],
+  "recurring_fragments": [],
+  "visual_cues": []
+}

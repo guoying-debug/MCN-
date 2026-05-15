@@ -1,0 +1,31 @@
+{
+  "influencer_name": "凌二七",
+  "hook_types": [
+    "痛点共鸣型",
+    "实用性分享型"
+  ],
+  "content_structure": [
+    "食材准备",
+    "烹饪步骤",
+    "健康提示",
+    "总结分享"
+  ],
+  "language_style": {
+    "sentence_length": "短句",
+    "tone": "口语化",
+    "signature_phrases": [
+      "真的太好吃了",
+      "完全不会有负担"
+    ],
+    "ending_formula": "好了，今天就分享到这里。我是027，我们一起好好吃饭。"
+  },
+  "shot_preferences": {
+    "camera_style": "手持",
+    "scene": "厨房",
+    "product_placement": "食材和成品展示"
+  },
+  "avoid": [
+    "过于复杂的烹饪步骤",
+    "专业术语"
+  ]
+}
